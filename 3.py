@@ -1,5 +1,6 @@
 import numpy as np
 
+
 print("Введите коэффициенты системы 2x2:")
 a11, a12, b1 = map(float, input("a11 a12 b1: ").split())
 a21, a22, b2 = map(float, input("a21 a22 b2: ").split())
